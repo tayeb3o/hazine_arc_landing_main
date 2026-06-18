@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Hazine Arc V3 pub",
+  "description": "A premium, ultra-modern, Shariah-compliant holding entity and hybrid finance firm landing page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
