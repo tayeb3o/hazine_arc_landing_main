@@ -34,6 +34,14 @@ import {
 import { IslamicMicrofinanceNetwork } from "./components/IslamicMicrofinanceNetwork";
 import ParticleBackground from "./components/ParticleBackground";
 
+import imgHazineWearLogo from "./assets/images/hazine_wear_logo.png";
+import imgRwaTech from "./assets/images/rwa_tech_1781601416172.jpg";
+import imgRwaCoaching from "./assets/images/rwa_coaching_1781601482038.jpg";
+import imgRwaAgri from "./assets/images/rwa_agri_1781601430277.jpg";
+import imgRwaLivestock from "./assets/images/rwa_livestock_1781601445697.jpg";
+import imgRwaRetail from "./assets/images/rwa_retail_1781601462796.jpg";
+import imgCyberpunkBlueMosque from "./assets/images/cyberpunk_blue_mosque_1781697164489.jpg";
+
 // --- INTERACTIVE GEOMETRIC PLACEHOLDER UTILITY ---
 // Allows clicking or dragging to upload custom artwork inside placeholders for live previewing!
 const AnimatedCounter = ({
@@ -1132,7 +1140,7 @@ export default function App() {
       description: "An elite garments production and premium retail brand operating structurally under our Shariah-compliant real-world asset (RWA) portfolio.\n\nMerging high-end street culture with automated inventory tracking, localized smart-contract sales capabilities, and cross-border digital scaling to ensure sustainable capital growth.",
       status: "Active & Scaling",
       sector: "Retail & E-Commerce",
-      image: "/src/assets/images/hazine_wear_logo.png",
+      image: imgHazineWearLogo,
       instagramUrl: "https://www.instagram.com/hazine.wear?igsh=MWFnYm9mcDB4YWp6aA==",
       facebookUrl: "https://www.facebook.com/share/1dLS6bJ9D7/",
       tiktokUrl: "https://www.tiktok.com/@hazine.wear?_r=1&_t=ZS-97JAiu9VNfp",
@@ -1284,7 +1292,7 @@ export default function App() {
         "Focusing on rapid-growth tech enterprises, enterprise tooling, and infrastructure optimization that provide substantial venture returns without riba-based debt cycles.",
       badge: "Tech & Dev",
       id: "rwa-1",
-      image: "/src/assets/images/rwa_tech_1781601416172.jpg",
+      image: imgRwaTech,
     },
     {
       title: "Business Coaching & Education",
@@ -1293,7 +1301,7 @@ export default function App() {
         "Investing in human capital by funding specialized academies, B2B coaching networks, and educational frameworks designed to elevate the commercial landscape of emerging markets.",
       badge: "Education",
       id: "rwa-2",
-      image: "/src/assets/images/rwa_coaching_1781601482038.jpg",
+      image: imgRwaCoaching,
     },
     {
       title: "Agriculture & Farming",
@@ -1302,7 +1310,7 @@ export default function App() {
         "Sourcing and managing high-demand food supply grids. Utilizing non-interest financing structures (Salam) to support sustainable farming networks.",
       badge: "Agro-Grids",
       id: "rwa-3",
-      image: "/src/assets/images/rwa_agri_1781601430277.jpg",
+      image: imgRwaAgri,
     },
     {
       title: "Livestock & Food Processing",
@@ -1311,7 +1319,7 @@ export default function App() {
         "Providing structural capital to livestock breeders and modern food processing facilities that adhere strictly to halal and ethical consumption standards.",
       badge: "Livestock",
       id: "rwa-4",
-      image: "/src/assets/images/rwa_livestock_1781601445697.jpg",
+      image: imgRwaLivestock,
     },
     {
       title: "Retail & E-Commerce",
@@ -1320,7 +1328,7 @@ export default function App() {
         "Leveraging robust B2B and B2C channels, ensuring secure inventory procurement and localized electronic sales hubs designed for peak capital retention.",
       badge: "E-Commerce",
       id: "rwa-5",
-      image: "/src/assets/images/rwa_retail_1781601462796.jpg",
+      image: imgRwaRetail,
     },
   ];
 
@@ -1846,7 +1854,7 @@ export default function App() {
             {/* Ambient Illustration - Generated visual representation of the Hub */}
             <div className="relative mt-8 mb-16 max-w-3xl mx-auto rounded-2xl overflow-hidden border border-gray-800 shadow-[0_0_30px_rgba(217,70,239,0.15)] group">
               <img
-                src="/src/assets/images/cyberpunk_blue_mosque_1781697164489.jpg"
+                src={imgCyberpunkBlueMosque}
                 alt="Blue Mosque Futuristic Cyberpunk Render"
                 className="w-full h-auto aspect-[16/9] object-cover filter brightness-[0.8] hover:brightness-[0.95] hover:scale-[1.01] transition-all duration-500 rounded-2xl"
                 referrerPolicy="no-referrer"
